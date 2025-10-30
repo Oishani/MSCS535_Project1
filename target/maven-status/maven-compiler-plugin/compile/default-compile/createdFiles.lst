@@ -1,0 +1,7 @@
+com/secure/app/repository/UserRepository.class
+com/secure/app/entity/User.class
+com/secure/app/controller/AuthController.class
+com/secure/app/config/WebSecurityConfig.class
+com/secure/app/controller/UserController.class
+com/secure/app/service/UserService.class
+com/secure/app/SecureDatabaseApplication.class
